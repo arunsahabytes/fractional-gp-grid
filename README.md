@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24612793.svg)](https://doi.org/10.5281/zenodo.24612793)
+
 # The fractional general position number of square grids
 
 Paper and verification code for a proof that, for every n ≥ 3,
