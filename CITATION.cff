@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper as below."
+title: "The Fractional General Position Number of Square Grids: paper and verification code"
+type: software
+authors:
+  - family-names: Saha
+    given-names: Arun
+    orcid: "https://orcid.org/0009-0005-2346-4371"
+repository-code: "https://github.com/arunsahabytes/fractional-gp-grid"
+license: MIT
+date-released: 2026-11-28
+keywords:
+  - general position
+  - fractional isometric path number
+  - grid graphs
+  - linear programming duality
+preferred-citation:
+  type: article
+  status: preprint
+  title: "The Fractional General Position Number of Square Grids"
+  authors:
+    - family-names: Saha
+      given-names: Arun
+      orcid: "https://orcid.org/0009-0005-2346-4371"
+  year: 2026
+  month: 11
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.24612793"
+  url: "https://doi.org/10.5281/zenodo.24612793"

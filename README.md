@@ -9,7 +9,7 @@ Paper and verification code for a proof that, for every n ≥ 3,
 
 This settles Conjecture 5.38 of Chandran, Klavžar and Tuite, *The general position problem: a survey* ([arXiv:2501.19385](https://arxiv.org/abs/2501.19385)). The conjecture says the lower bounds of Fitzpatrick, Janssen and Nowakowski (*Australas. J. Combin.* 34, 2006) are exact.
 
-- Paper: [`proof_fractional_gp_square_grid.pdf`](proof_fractional_gp_square_grid.pdf) (LaTeX source alongside)
+- Paper: [`proof_fractional_gp_square_grid.pdf`](proof_fractional_gp_square_grid.pdf) (LaTeX source alongside). Preprint on Zenodo: [doi:10.5281/zenodo.24612793](https://doi.org/10.5281/zenodo.24612793)
 - Author: Arun Saha, independent researcher. ORCID: [0009-0005-2346-4371](https://orcid.org/0009-0005-2346-4371)
 
 ## Verification code
